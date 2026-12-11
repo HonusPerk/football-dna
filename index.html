@@ -7,7 +7,7 @@
   <meta name="description" content="Discover your closest footballing twin across generations with an in-depth, no-sign-in playing style assessment.">
   <title>Football DNA | Find Your Footballing Twin</title>
   <link rel="stylesheet" href="./style.css">
-</head>
+<style>.answer-list{display:grid;gap:10px}.result-card{margin:20px 0}.result-screen{padding:40px 0}.result-screen h2{font-size:clamp(44px,9vw,90px)}.result-card h3{font-size:30px}.result-card progress{width:100%;accent-color:#d0fc75}.result-card h4{margin-bottom:5px}.choice-grid{display:flex;flex-wrap:wrap;gap:8px}.quiz-footer{display:flex;justify-content:space-between;margin-top:20px}.result-screen button{margin:5px}.progress-track{height:8px;background:#294335}.progress-fill{height:100%;background:#d0fc75}</style></head>
 <body>
   <div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
   <header class="site-header">
@@ -31,7 +31,7 @@
       <div class="context-note">This is an exploratory, entertainment-oriented style comparison, not a validated scouting assessment. Historical player profiles are editorial approximations.</div>
     </section>
     <section id="setup" class="screen hidden narrow">
-      <p class="eyebrow">01 / PLAYER PROFILE</p><h2>FIRST, THE<br><em>ESSENTIALS.</em></h2><p class="intro">Tell us where you play. We'll use the same underlying playing-style model for everyone, plus questions tailored to your position.</p>
+      <p class="eyebrow">01 / PLAYER PROFILE</p><h2>FIRST, THE<br><em>ESSENTIALS.</em></h2><p class="intro">Tell us where you play. We'll use the same underlying playing-style model for everyone, with position-aware matching.</p>
       <form id="setup-form" class="form-card">
         <label class="field"><span>FIRST NAME OR NICKNAME <small>(OPTIONAL)</small></span><input id="nickname" name="nickname" maxlength="32" placeholder="What should we call you?" autocomplete="off"></label>
         <div class="field"><span>PRIMARY POSITION</span><div id="positions" class="choice-grid" role="radiogroup" aria-label="Primary position"></div></div>
@@ -56,6 +56,6 @@
     <section id="results" class="screen hidden result-screen"><div id="result-content"></div></section>
   </main>
   <footer class="site-footer"><span>© FOOTBALL DNA · BUILT FOR THE BEAUTIFUL GAME</span><span>Independent fan project. No affiliation with any player, club, or federation.</span></footer>
-  <script src="./data.js"></script><script src="./app.js"></script>
+  <script src="./questions.js"></script><script src="./players.js"></script><script src="./engine.js"></script><script src="./app.js"></script>
 </body>
 </html>
