@@ -282,52 +282,52 @@ globalThis.DNA_QUESTIONS = [
     "prompt": "Time late runs from deeper positions"
   },
   {
-    "section": "Mentality",
+    "section": "Footballing identity",
     "type": "habit",
-    "key": "lead",
-    "prompt": "Communicate and organize teammates"
+    "key": "improvise",
+    "prompt": "Invent an unexpected solution rather than use a familiar pattern"
   },
   {
-    "section": "Mentality",
+    "section": "Footballing identity",
     "type": "habit",
-    "key": "intensity",
-    "prompt": "Maintain aggressive competitive intensity"
+    "key": "explosive",
+    "prompt": "Use sudden bursts rather than steady movement"
   },
   {
-    "section": "Mentality",
+    "section": "Footballing identity",
     "type": "habit",
-    "key": "patience",
-    "prompt": "Wait for the right opening"
+    "key": "methodical",
+    "prompt": "Consciously calculate several options before acting"
   },
   {
-    "section": "Mentality",
+    "section": "Footballing identity",
     "type": "habit",
-    "key": "initiative",
-    "prompt": "Take responsibility in difficult moments"
+    "key": "flair",
+    "prompt": "Use expressive feints or unusual touches rather than simple execution"
   },
   {
-    "section": "Mentality",
+    "section": "Footballing identity",
     "type": "habit",
-    "key": "discipline",
-    "prompt": "Maintain tactical instructions under pressure"
+    "key": "signature",
+    "prompt": "Return to a practiced signature move when challenged"
   },
   {
-    "section": "Mentality",
+    "section": "Footballing identity",
     "type": "habit",
-    "key": "resilience",
-    "prompt": "Stay engaged after making a mistake"
+    "key": "finesse",
+    "prompt": "Rely on subtle touches and body feints rather than force"
   },
   {
-    "section": "Mentality",
+    "section": "Footballing identity",
     "type": "habit",
-    "key": "team",
-    "prompt": "Prioritize team structure over personal involvement"
+    "key": "involvement",
+    "prompt": "Seek frequent touches even when not directly threatening goal"
   },
   {
-    "section": "Mentality",
+    "section": "Footballing identity",
     "type": "habit",
-    "key": "adapt",
-    "prompt": "Change your approach when a tactic fails"
+    "key": "compact",
+    "prompt": "Use a low, compact body posture when changing direction"
   },
   {
     "section": "Match decisions",
@@ -453,15 +453,15 @@ globalThis.DNA_QUESTIONS = [
     "section": "Match decisions",
     "type": "scenario",
     "keys": [
-      "initiative",
-      "patience",
-      "team"
+      "improvise",
+      "methodical",
+      "signature"
     ],
     "prompt": "Your team is struggling to create chances.",
     "labels": [
-      "Take responsibility and try something",
-      "Wait for a clear opening",
-      "Maintain the team shape"
+      "Invent an unexpected solution",
+      "Calculate the best available option",
+      "Use a familiar practiced pattern"
     ]
   },
   {
