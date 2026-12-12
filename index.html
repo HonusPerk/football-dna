@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#091610">
+  <meta name="description" content="Discover your closest footballing twin across generations with an in-depth, no-sign-in playing style assessment.">
+  <title>Football DNA | Find Your Footballing Twin</title>
+  <link rel="stylesheet" href="./style.css">
+<style>.answer-list{display:grid;gap:10px}.result-card{margin:20px 0}.result-screen{padding:40px 0}.result-screen h2{font-size:clamp(44px,9vw,90px)}.result-card h3{font-size:30px}.result-card progress{width:100%;accent-color:#d0fc75}.result-card h4{margin-bottom:5px}.choice-grid{display:flex;flex-wrap:wrap;gap:8px}.quiz-footer{display:flex;justify-content:space-between;margin-top:20px}.result-screen button{margin:5px}.progress-track{height:8px;background:#294335}.progress-fill{height:100%;background:#d0fc75}</style></head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Football DNA home"><span class="brand-emblem">◈</span><span>FOOTBALL<span class="lime">DNA</span></span></a>
+    <span class="header-caption">THE PLAYING-STYLE LAB</span>
+    <button id="restart-top" class="button-quiet hidden" type="button">Start over</button>
+  </header>
+  <main id="app">
+    <section id="welcome" class="welcome screen">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow"><span class="pulse"></span> A NEW WAY TO KNOW YOUR GAME</p>
+          <h1>EVERY PLAYER<br>HAS A <em>DNA.</em></h1>
+          <p class="hero-lead">From the greatest legends to the most distinctive unsung heroes. Discover the professional footballer who <strong>plays most like you.</strong></p>
+          <div class="hero-actions"><button id="start" class="button button-primary">FIND MY FOOTBALLING TWIN <span aria-hidden="true">↗</span></button><button id="continue" class="button button-secondary hidden">RESUME ASSESSMENT</button></div>
+          <p class="micro"><span aria-hidden="true">✓</span> No account <span aria-hidden="true">·</span> Free <span aria-hidden="true">·</span> Saves on this device</p>
+        </div>
+        <div class="pitch-art" aria-hidden="true"><div class="pitch"><div class="midline"></div><div class="center-circle"></div><div class="box-left"></div><div class="box-right"></div><div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div><div class="dot d4"></div><div class="dot d5"></div><div class="dot d6"></div><div class="dot d7"></div><div class="dot d8"></div><div class="ball-line"></div></div><span class="pitch-tag">THE GAME IS IN THE DETAILS</span></div>
+      </div>
+      <div class="feature-strip"><div><b>ALL ERAS</b><small>From early icons to modern stars</small></div><div><b>POSITION-AWARE</b><small>Questions shaped around your role</small></div><div><b>STYLE FIRST</b><small>How you play, not how famous you are</small></div><div><b>TOP MATCHES</b><small>See your closest footballing twins</small></div></div>
+      <div class="context-note">This is an exploratory, entertainment-oriented style comparison, not a validated scouting assessment. Historical player profiles are editorial approximations.</div>
+    </section>
+    <section id="setup" class="screen hidden narrow">
+      <p class="eyebrow">01 / PLAYER PROFILE</p><h2>FIRST, THE<br><em>ESSENTIALS.</em></h2><p class="intro">Tell us where you play. We'll use the same underlying playing-style model for everyone, with position-aware matching.</p>
+      <form id="setup-form" class="form-card">
+        <label class="field"><span>FIRST NAME OR NICKNAME <small>(OPTIONAL)</small></span><input id="nickname" name="nickname" maxlength="32" placeholder="What should we call you?" autocomplete="off"></label>
+        <div class="field"><span>PRIMARY POSITION</span><div id="positions" class="choice-grid" role="radiogroup" aria-label="Primary position"></div></div>
+        <div class="field"><span>DOMINANT FOOT</span><div id="feet" class="choice-grid three" role="radiogroup" aria-label="Dominant foot"></div></div>
+        <p class="intro">Men’s football · All outfield positions · All generations</p>
+        <p class="intro">65 questions · Complete playing profile</p>
+        <button class="button button-primary full" type="submit">ENTER THE SCOUTING ROOM ↗</button>
+      </form>
+    </section>
+    <section id="quiz" class="screen hidden narrow">
+      <div class="quiz-header"><div><p class="eyebrow" id="section-label">YOUR FOOTBALL DNA</p><p class="small-muted" id="counter">Question 1</p></div><span id="percent" class="percent">0%</span></div>
+      <div class="progress-track"><div id="progress-fill" class="progress-fill"></div></div>
+      <div class="question-card">
+        <p id="question-context" class="question-context">PLAYING STYLE</p>
+        <h2 id="question-title" class="question-title">Your instinct under pressure?</h2>
+        <p id="question-help" class="question-help">Choose what actually describes you on the pitch, not what you wish were true.</p>
+        <div id="answers" class="answer-list" role="radiogroup" aria-label="Select your answer"></div>
+        <div class="quiz-footer"><button id="back" class="button button-secondary" type="button">← BACK</button><button id="next" class="button button-primary" type="button" disabled>NEXT →</button></div>
+      </div>
+      <p class="save-note">Your progress is automatically saved on this device. Answers are not uploaded anywhere.</p>
+    </section>
+    <section id="results" class="screen hidden result-screen"><div id="result-content"></div></section>
+  </main>
+  <footer class="site-footer"><span>© FOOTBALL DNA · BUILT FOR THE BEAUTIFUL GAME</span><span>Independent fan project. No affiliation with any player, club, or federation.</span></footer>
+  <script src="./questions.js"></script><script src="./players.js"></script><script src="./engine.js"></script><script src="./app.js"></script>
+</body>
+</html>
