@@ -81,13 +81,13 @@ globalThis.DNA_QUESTIONS = [
     "section": "Technical ability",
     "type": "ability",
     "key": "finish",
-    "prompt": "Convert clear chances"
+    "prompt": "Finish a clear chance inside the penalty area, regardless of how often you get one"
   },
   {
     "section": "Technical ability",
     "type": "ability",
     "key": "shot",
-    "prompt": "Threaten from distance"
+    "prompt": "Strike accurately and powerfully from outside the penalty area"
   },
   {
     "section": "Technical ability",
@@ -165,7 +165,7 @@ globalThis.DNA_QUESTIONS = [
     "section": "Attacking habits",
     "type": "habit",
     "key": "shoot",
-    "prompt": "Look for a shot yourself"
+    "prompt": "Choose to shoot when a realistic opportunity opens up"
   },
   {
     "section": "Attacking habits",
@@ -380,7 +380,7 @@ globalThis.DNA_QUESTIONS = [
     "keys": [
       "shoot",
       "combine",
-      "cross"
+      "crosshabit"
     ],
     "prompt": "You receive near the edge of the box.",
     "labels": [
@@ -478,5 +478,132 @@ globalThis.DNA_QUESTIONS = [
       "Sprint behind the back line",
       "Offer a nearby passing option"
     ]
+  },
+  {
+    "type": "habit",
+    "key": "shotvolume",
+    "prompt": "Attempt shots during a typical full match",
+    "section": "Actual match tendencies",
+    "labels": [
+      "0–1 shots",
+      "2–3 shots",
+      "4–5 shots",
+      "6–7 shots",
+      "8 or more shots"
+    ]
+  },
+  {
+    "type": "habit",
+    "key": "longshoot",
+    "prompt": "Attempt shots from outside the penalty area",
+    "section": "Actual match tendencies"
+  },
+  {
+    "type": "habit",
+    "key": "crosshabit",
+    "prompt": "Deliver crosses during matches",
+    "section": "Actual match tendencies"
+  },
+  {
+    "type": "habit",
+    "key": "shield",
+    "prompt": "Use your body to protect possession",
+    "section": "Actual match tendencies"
+  },
+  {
+    "type": "habit",
+    "key": "ballwin",
+    "prompt": "Actively seek to win possession rather than wait for a mistake",
+    "section": "Actual match tendencies"
+  },
+  {
+    "type": "habit",
+    "key": "anchor",
+    "prompt": "Remain behind the ball to protect against counterattacks",
+    "section": "Actual match tendencies"
+  },
+  {
+    "type": "habit",
+    "key": "secondball",
+    "prompt": "Position yourself to win loose balls and second balls",
+    "section": "Actual match tendencies"
+  },
+  {
+    "type": "habit",
+    "key": "aerialhabit",
+    "prompt": "Seek aerial contests in open play",
+    "section": "Actual match tendencies"
+  },
+  {
+    "type": "habit",
+    "key": "dribblehabit",
+    "prompt": "Attempt to beat opponents with the ball at your feet",
+    "section": "Actual match tendencies"
+  },
+  {
+    "type": "habit",
+    "key": "shorthabit",
+    "prompt": "Choose short simple passes over ambitious passes",
+    "section": "Actual match tendencies"
+  },
+  {
+    "type": "habit",
+    "key": "longhabit",
+    "prompt": "Attempt long passes or switches",
+    "section": "Actual match tendencies"
+  },
+  {
+    "type": "habit",
+    "key": "tacklehabit",
+    "prompt": "Go into tackles rather than contain the opponent",
+    "section": "Actual match tendencies"
+  },
+  {
+    "type": "habit",
+    "key": "intercepthabit",
+    "prompt": "Step into passing lanes to win possession",
+    "section": "Actual match tendencies"
+  },
+  {
+    "type": "ability",
+    "key": "shotpower",
+    "prompt": "Generate powerful shots without sacrificing accuracy",
+    "section": "Specific abilities"
+  },
+  {
+    "type": "ability",
+    "key": "volley",
+    "prompt": "Strike a moving ball first time",
+    "section": "Specific abilities"
+  },
+  {
+    "type": "ability",
+    "key": "defposition",
+    "prompt": "Recognize danger and position yourself to stop it",
+    "section": "Specific abilities"
+  },
+  {
+    "type": "ability",
+    "key": "shieldability",
+    "prompt": "Keep possession when challenged from behind",
+    "section": "Specific abilities"
+  },
+  {
+    "type": "ability",
+    "key": "passingpressure",
+    "prompt": "Complete passes while being pressed",
+    "section": "Specific abilities"
+  },
+  {
+    "type": "habit",
+    "key": "setpiece",
+    "prompt": "Attack aerial balls on attacking set pieces",
+    "section": "Actual match tendencies"
+  },
+  {
+    "type": "habit",
+    "key": "selective",
+    "prompt": "Pass up speculative shots to wait for a better opportunity",
+    "section": "Actual match tendencies"
   }
 ];
